@@ -5,19 +5,19 @@ body{
     text-align: left;
 }
 .center-image{
-    display: block;
-    margin-left: auto;
-    margin-right: auto;
-    width: 200px;
-    border-radius: 70px;
-    box-shadow: 10px 10px 5px grey;
+    display : block;
+    margin-left : auto;
+    margin-right : auto;
+    width : 200px;
+    border-radius : 70px;
+    box-shadow : 10px 10px 5px grey;
 
 
 }
 h1{
     display:block;
     color:black
-    align-text: center;
+    align-text : center;
     margin: 20px;
 
 }
